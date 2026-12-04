@@ -1,0 +1,6 @@
+{
+  "name": "Wayfinder",
+  "description": "Step-by-step career, stream, skill, project, hackathon, and internship guidance for students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
